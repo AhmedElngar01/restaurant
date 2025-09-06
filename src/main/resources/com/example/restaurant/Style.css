@@ -1,0 +1,27 @@
+.button {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-pref-width: 8.5em;
+    -fx-pref-height: 2.9em;
+    -fx-border-color: #b5b2ac;
+    -fx-border-width: 0.2em;
+    -fx-border-radius: 11px;
+    -fx-background-radius: 11px;
+    -fx-cursor: hand;
+    -fx-padding: 0 10 0 10;
+    -fx-font-size: 14px;
+    -fx-transition: all 0.6s ease;
+}
+
+.button:hover {
+    -fx-background-color: #b5b2ac;
+}
+
+.icon {
+    -fx-translate-x: 0;
+    -fx-transition: all 0.6s ease;
+}
+
+.button:hover .icon {
+    -fx-translate-x: 5;
+}
